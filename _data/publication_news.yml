@@ -1,5 +1,23 @@
 # Publication-level coverage, keyed by the figure filename in publications.yml.
 
+any2any.png:
+  title: "Any2Any: Unified Arbitrary Modality Translation for Remote Sensing"
+  links:
+    - label: "遥感与深度学习：Any2Any 遥感影像跨模态翻译"
+      url: "https://mp.weixin.qq.com/s?__biz=MzU2NTc2MjU2OQ==&mid=2247506496&idx=1&sn=81f2e90eee1a726abd3b122eeb202156&chksm=fda75d05dcde16865e00b9af26a96755e61951dbc8a197be31c51ad8611808ea7543c32530e8"
+
+damp.png:
+  title: "Degradation-Aware Metric Prompting for Hyperspectral Image Restoration"
+  links:
+    - label: "遥感与深度学习：DAMP 高光谱图像统一复原"
+      url: "https://mp.weixin.qq.com/s?__biz=MzU2NTc2MjU2OQ==&mid=2247507625&idx=1&sn=ab94bcb179d074e0237f4f5f13df4ef7&chksm=fd398b90559813dc1d2f5005e71ecf73a4ca98ab2d2b26661444b91ba5f87860078cdba2bf0f"
+
+unigeoseg.png:
+  title: "UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes"
+  links:
+    - label: "遥感与深度学习：UniGeoSeg 开放世界遥感分割与百万级指令数据集"
+      url: "https://mp.weixin.qq.com/s?__biz=MzU2NTc2MjU2OQ==&mid=2247503563&idx=1&sn=f16fb972ff2c4b98155591bf4400b8d7&chksm=fd3543e7bff85eaaa465b2ba5e58c29d08002e48594851cb10e7471fd7c332ad20198a6809a3"
+
 sarmae.png:
   title: "SARMAE: Masked Autoencoder for SAR Representation Learning"
   links:
