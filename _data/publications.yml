@@ -60,54 +60,6 @@
       image: mbti.png
       links:
         Code: https://github.com/Azhenmiddleblock/MBTI
-    - title: "PHDMamba: Progressive Hybrid Mamba for Hyperspectral Image Classification"
-      authors: Yichu Xu, Chengxi Han, Shi Chen, Yao Jin, Yuchun Miao, Haonan Guo, Di Wang†
-      venue: IEEE Geoscience and Remote Sensing Letters (GRSL)
-      year: 2025
-      paper: https://ieeexplore.ieee.org/document/11222630
-      image: phdmamba.png
-      links:
-        Code: https://github.com/YichuXu/PHDMamba
-    - title: "DCN-T: Dual Context Network with Transformer for Hyperspectral Image Classification"
-      authors: Di Wang, Jing Zhang, Bo Du, Liangpei Zhang, Dacheng Tao
-      venue: IEEE Transactions on Image Processing (TIP)
-      year: 2023
-      paper: https://ieeexplore.ieee.org/document/10112639
-      image: dcnt.png
-      links:
-        Code: https://github.com/DotWang/DCN-T
-    - title: "HKNAS: Classification of Hyperspectral Imagery Based on Hyper Kernel Neural Architecture Search"
-      authors: Di Wang, Bo Du, Liangpei Zhang, Dacheng Tao
-      venue: IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
-      year: 2023
-      paper: https://ieeexplore.ieee.org/document/10159237
-      image: hknas.png
-      links:
-        Code: https://github.com/DotWang/HKNAS
-    - title: Spectral-Spatial Global Graph Reasoning for Hyperspectral Image Classification
-      authors: Di Wang, Bo Du, Liangpei Zhang
-      venue: IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
-      year: 2023
-      paper: https://ieeexplore.ieee.org/document/10114988
-      image: ssgrn.png
-      links:
-        Code: https://github.com/DotWang/SSGRN
-    - title: Fully Contextual Network for Hyperspectral Scene Parsing
-      authors: Di Wang, Bo Du, Liangpei Zhang
-      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
-      year: 2021
-      paper: https://ieeexplore.ieee.org/document/9347487
-      image: fcont.png
-      links:
-        Code: https://github.com/DotWang/FullyContNet
-    - title: Adaptive Spectral–Spatial Multiscale Contextual Feature Extraction for Hyperspectral Image Classification
-      authors: Di Wang, Bo Du, Liangpei Zhang, Yonghao Xu
-      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
-      year: 2020
-      paper: https://ieeexplore.ieee.org/document/9121743
-      image: assmn.png
-      links:
-        Code: https://github.com/DotWang/ASSMN
 - direction: Geospatial Cognition and Reasoning
   papers:
     - title: "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization"
@@ -185,3 +137,53 @@
       image: agrifood_survey.png
       links:
         Project: https://github.com/Frenkie14/Agrifood-Survey
+- direction: Hyperspectral Image Analysis
+  papers:
+    - title: "PHDMamba: Progressive Hybrid Mamba for Hyperspectral Image Classification"
+      authors: Yichu Xu, Chengxi Han, Shi Chen, Yao Jin, Yuchun Miao, Haonan Guo, Di Wang†
+      venue: IEEE Geoscience and Remote Sensing Letters (GRSL)
+      year: 2025
+      paper: https://ieeexplore.ieee.org/document/11222630
+      image: phdmamba.png
+      links:
+        Code: https://github.com/YichuXu/PHDMamba
+    - title: "DCN-T: Dual Context Network with Transformer for Hyperspectral Image Classification"
+      authors: Di Wang, Jing Zhang, Bo Du, Liangpei Zhang, Dacheng Tao
+      venue: IEEE Transactions on Image Processing (TIP)
+      year: 2023
+      paper: https://ieeexplore.ieee.org/document/10112639
+      image: dcnt.png
+      links:
+        Code: https://github.com/DotWang/DCN-T
+    - title: "HKNAS: Classification of Hyperspectral Imagery Based on Hyper Kernel Neural Architecture Search"
+      authors: Di Wang, Bo Du, Liangpei Zhang, Dacheng Tao
+      venue: IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
+      year: 2023
+      paper: https://ieeexplore.ieee.org/document/10159237
+      image: hknas.png
+      links:
+        Code: https://github.com/DotWang/HKNAS
+    - title: Spectral-Spatial Global Graph Reasoning for Hyperspectral Image Classification
+      authors: Di Wang, Bo Du, Liangpei Zhang
+      venue: IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
+      year: 2023
+      paper: https://ieeexplore.ieee.org/document/10114988
+      image: ssgrn.png
+      links:
+        Code: https://github.com/DotWang/SSGRN
+    - title: Fully Contextual Network for Hyperspectral Scene Parsing
+      authors: Di Wang, Bo Du, Liangpei Zhang
+      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
+      year: 2021
+      paper: https://ieeexplore.ieee.org/document/9347487
+      image: fcont.png
+      links:
+        Code: https://github.com/DotWang/FullyContNet
+    - title: Adaptive Spectral–Spatial Multiscale Contextual Feature Extraction for Hyperspectral Image Classification
+      authors: Di Wang, Bo Du, Liangpei Zhang, Yonghao Xu
+      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
+      year: 2020
+      paper: https://ieeexplore.ieee.org/document/9121743
+      image: assmn.png
+      links:
+        Code: https://github.com/DotWang/ASSMN

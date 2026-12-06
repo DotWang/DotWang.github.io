@@ -1,28 +1,34 @@
 # Publication-level coverage, keyed by the figure filename in publications.yml.
 
-dial.png:
-  title: "DIAL: Dynamic and Informed Adjustment of the Native Stochastic Law for Reliable Weather Ensembles"
-  links:
-    - label: "团队十篇空天视觉智能代表成果"
-      url: "https://mp.weixin.qq.com/s/Vac3GYCWIsdX4BA5mYmaTA"
-
-rsvideo.png:
-  title: "RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?"
-  links:
-    - label: "团队十篇空天视觉智能代表成果"
-      url: "https://mp.weixin.qq.com/s/Vac3GYCWIsdX4BA5mYmaTA"
-
 sarmae.png:
   title: "SARMAE: Masked Autoencoder for SAR Representation Learning"
   links:
-    - label: "团队十篇空天视觉智能代表成果"
-      url: "https://mp.weixin.qq.com/s/Vac3GYCWIsdX4BA5mYmaTA"
+    - label: "遥感与深度学习：SARMAE 遥感基础模型与百万级 SAR 数据集"
+      url: "https://mp.weixin.qq.com/s?__biz=MzU2NTc2MjU2OQ==&mid=2247503372&idx=1&sn=76876a147e8e6190355910f4907c221f&chksm=fcb4416acbc3c87c86f15b928b3380480fea296559dbe1c61c27945067c7fd1ee40252ab3e10#rd"
 
 geobridge.png:
   title: "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization"
   links:
-    - label: "团队十篇空天视觉智能代表成果"
-      url: "https://mp.weixin.qq.com/s/Vac3GYCWIsdX4BA5mYmaTA"
+    - label: "遥感与深度学习：GeoBridge 多视角遥感地理定位"
+      url: "https://mp.weixin.qq.com/s/sELlfI9WlzjMVb7Xw6Uw1g"
+
+spex.png:
+  title: "SPEX: A Vision–Language Model for Land Cover Extraction on Spectral Remote Sensing Images"
+  links:
+    - label: "遥感与深度学习：SPEX 多光谱遥感地物提取"
+      url: "https://mp.weixin.qq.com/s?__biz=MzU2NTc2MjU2OQ==&mid=2247504412&idx=1&sn=607578e3f16c35c1123e238d66bb1fb4&chksm=fd1b722e8e55832849cab802dbeeef73d30136dcec7bedea2710351841fdfd37348fd73a02c6"
+
+rsvideo.png:
+  title: "RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?"
+  links:
+    - label: "遥感与深度学习：RSVideo 遥感视频理解与评测"
+      url: "https://mp.weixin.qq.com/s?__biz=MzU2NTc2MjU2OQ==&mid=2247509275&idx=1&sn=2c77d43b5f9be980d922c800b5dca95d&chksm=fd0243bbaa2bc38ed1feabaf7def21d149845db112a267b7ddfe097368f8f064fccfee80dd0e"
+
+mbti.png:
+  title: "MBTI: A Multibranch Efficient Fine-Tuning Framework for Hyperspectral Image Classification With Foundation Models"
+  links:
+    - label: "遥感与深度学习：MBTI 高光谱基础模型的多分支微调"
+      url: "https://mp.weixin.qq.com/s?__biz=MzU2NTc2MjU2OQ==&mid=2247512256&idx=1&sn=520f79ccab1f865445a80791585ba8e1&chksm=fd3d3d19c7013e8326f79a90cfe2ab54f1355aa0440c61a1af93b0e5af23702add16d010051a"
 
 samrs.png:
   title: "SAMRS: Scaling-up Remote Sensing Segmentation Dataset with Segment Anything Model"
