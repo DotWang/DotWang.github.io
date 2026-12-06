@@ -11,8 +11,6 @@
         Code: https://github.com/WHU-Sigma/HyperSIGMA
         Project: https://whu-sigma.github.io/HyperSIGMA/
         Poster: /assets/img/pub/hypersigma_poster.png
-        NSFC Feature: https://www.nsfc.gov.cn/p1/3381/2825/79262.html
-        Award: https://sigma.whu.edu.cn/info/1051/4361.htm
     - title: "SARMAE: Masked Autoencoder for SAR Representation Learning"
       authors: "Danxu Liu*, Di Wang*, Hebaixu Wang*, Haoyang Chen*, Wentao Jiang, Yilin Cheng, Haonan Guo, Wei Cui, Jing Zhang"
       venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
@@ -47,7 +45,6 @@
       image: rvsa.png
       links:
         Code: https://github.com/ViTAE-Transformer/Remote-Sensing-RVSA
-        Wuhan University: https://sigma.whu.edu.cn/info/1051/1791.htm
     - title: An Empirical Study of Remote Sensing Pretraining
       authors: "Di Wang*, Jing Zhang*, Bo Du, Gui-Song Xia, Dacheng Tao"
       venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
@@ -57,6 +54,8 @@
       image: rsp.png
       links:
         Code: https://github.com/ViTAE-Transformer/RSP
+        Talk: https://www.bilibili.com/video/BV1y5411979L/?spm_id_from=333.999.0.0
+        Slide: https://mp.weixin.qq.com/s/-2PHJ4Iwi2sR2Iv5eaPZ2w
 
 - direction: Multimodal Geospatial Understanding
   papers:

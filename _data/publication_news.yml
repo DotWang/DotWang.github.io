@@ -1,0 +1,165 @@
+# Publication-level coverage, keyed by the figure filename in publications.yml.
+
+samrs.png:
+  title: "SAMRS: Scaling-up Remote Sensing Segmentation Dataset with Segment Anything Model"
+  links:
+    - label: "“巢湖明月”智算算力助力遥感图像多阶段预训练大模型发布"
+      url: "https://mp.weixin.qq.com/s/ESvl1nMPL7X4osT5Rg2O1g"
+
+s5_aaai.png:
+  title: "S5: Scalable Semi-Supervised Semantic Segmentation in Remote Sensing"
+  links:
+    - label: "武大提出S5框架：首个遥感领域可扩展的半监督语义分割框架"
+      url: "https://mp.weixin.qq.com/s/fBipc__O8rXP55RxWsRk5w"
+    - label: "武大团队首次将半监督学习扩展到百万级遥感数据预训练, 代码已开源！"
+      url: "https://mp.weixin.qq.com/s/hHpkXwFPstwpsIixxLeJEg"
+
+roma_neurips.png:
+  title: "RoMA: Scaling up Mamba-based Foundation Models for Remote Sensing"
+  links:
+    - label: "自回归预训练首个mamba架构的遥感基础模型, 验证mamba的scaling能力"
+      url: "https://mp.weixin.qq.com/s/bIbhA11mysGlhe9ngYURCg"
+
+selectivemae.jpg:
+  title: "Harnessing Massive Satellite Imagery with Efficient Masked Image Modeling"
+  links:
+    - label: "释放海量卫星图像的潜力! SelectiveMAE：高效的遥感掩码图像建模"
+      url: "https://mp.weixin.qq.com/s/g2m_EpM8CqnFZ5ZTvA86VQ"
+
+xlrsbench.png:
+  title: "XLRS-Bench: Could Your Multimodal LLMs Understand Extremely Large Ultra-High-Resolution Remote Sensing Imagery?"
+  links:
+    - label: "超大幅面尺度下, 多模态大模型还能完成遥感感知与推理吗？"
+      url: "https://mp.weixin.qq.com/s/_hkeagbPpE10gv5bmfl3Lw"
+
+geollava8k_neurips.png:
+  title: "GeoLLaVA-8K: Scaling Remote-Sensing Multimodal Large Language Models to 8K Resolution"
+  links:
+    - label: "支持原生分辨率8k以上遥感超大幅面卫星数据智能解译! 数据代码全开源！"
+      url: "https://mp.weixin.qq.com/s/MFzla-b-QpNiZEx30cspKA"
+
+hypersigma.png:
+  title: "HyperSIGMA: Hyperspectral Intelligence Comprehension Foundation Model"
+  links:
+    - label: "IEEE GRSS Wuhan: 全球首个十亿级高光谱智能理解基础模型"
+      url: "https://mp.weixin.qq.com/s/tYqe95Ip-fRBM57F2F5rvw"
+    - label: "测国重新闻报道"
+      url: "https://mp.weixin.qq.com/s/dsUYTbZKfYBGmC4mju0zPg"
+    - label: "基金委新闻报道"
+      url: "https://www.nsfc.gov.cn/p1/3381/2825/79262.html"
+    - label: "数据代码模型均开源! HyperSIGMA高光谱遥感基础模型"
+      url: "https://mp.weixin.qq.com/s/7CBtVbv2PULV2Vl_mjK3Hw"
+    - label: "VALSE 2025人气海报"
+      url: "https://valser.org/2025/#/poster"
+    - label: "2025年度中国遥感优秀成果奖一等奖"
+      url: "https://sigma.whu.edu.cn/info/1051/4361.htm"
+
+mtp.png:
+  title: "MTP: Advancing Remote Sensing Foundation Model Via Multi-Task Pretraining"
+  links:
+    - label: "MTP: 基于遥感基础模型的多任务预训练范式"
+      url: "https://mp.weixin.qq.com/s/rCWZ4q3p8dqpZTLeO10Caw"
+
+rvsa.png:
+  title: "Advancing Plain Vision Transformer Towards Remote Sensing Foundation Model"
+  links:
+    - label: "全球首个面向遥感任务设计的亿级视觉Transformer大模型"
+      url: "https://mp.weixin.qq.com/s/AXdc0tXlyxFG5mVT7iB5qQ"
+    - label: "探索研究院年度高光时刻盘点"
+      url: "https://mp.weixin.qq.com/s/SewskD5hKVe6tcyFyCtLuQ"
+    - label: "测国重"
+      url: "http://liesmars.whu.edu.cn/info/1056/7243.htm"
+    - label: "遥感院"
+      url: "https://mp.weixin.qq.com/s/dGXPdC1H0s5cAbr_mf_Dvg"
+    - label: "AI研究院"
+      url: "http://ai.whu.edu.cn/index.php?a=show&catid=4&id=86"
+    - label: "多媒体中心"
+      url: "https://multimedia.whu.edu.cn/info/1387/3683.htm"
+    - label: "多媒体实验室"
+      url: "http://mmnce.whu.edu.cn/index.php?a=show&catid=4&id=161"
+    - label: "课题组"
+      url: "https://sigma.whu.edu.cn/info/1051/1791.htm"
+    - label: "慧天地"
+      url: "https://mp.weixin.qq.com/s/cB_xRHr-oqOetTVc9rhGsA"
+    - label: "泰伯网"
+      url: "https://www.taibo.cn/p/88566"
+    - label: "CVer"
+      url: "https://mp.weixin.qq.com/s/rdO3pPitTJY3MZutDW_TPg"
+    - label: "52CV"
+      url: "https://mp.weixin.qq.com/s/jfhkuPV-vlPXHxDh3RgBzA"
+    - label: "智源"
+      url: "https://hub.baai.ac.cn/view/22333"
+    - label: "极市平台"
+      url: "https://www.cvmart.net/community/detail/6956"
+    - label: "将门创投"
+      url: "https://mp.weixin.qq.com/s/mF8My7Ut6lKazIbdh37jzQ"
+    - label: "长江云"
+      url: "https://m.hbtv.com.cn/p/2388212.html"
+    - label: "汉新闻"
+      url: "https://www.163.com/dy/article/I0JB7TFS0530Q6HV.html"
+    - label: "湖北经视"
+      url: "https://m.toutiao.com/article/7213717612088738343/?app=news_article&timestamp=1679585644&use_new_style=1&req_id=202303232334038657975796B9E32983B3&group_id=7213717612088738343&wxshare_count=1&tt_from=weixin&utm_source=weixin&utm_medium=toutiao_android&utm_campaign=client_share&share_token=a929c0ca-a1cb-488c-bbd6-f7bc6de8e90d"
+    - label: "广东广电"
+      url: "http://k.sina.com.cn/article_6054450374_168df94c602001huuu.html"
+    - label: "澎湃新闻 “中国大模型，产业落地这一年”"
+      url: "https://www.thepaper.cn/newsDetail_forward_25885453"
+    - label: "观察者网 “中国大模型图鉴：深度解读《2023大模型落地应用案例集》”"
+      url: "https://www.guancha.cn/politics/2023_12_31_720859.shtml"
+    - label: "中国测绘学会低空开发与利用工作委员会《低空经济与时空智能协同驱动新质发展白皮书》"
+      url: "https://mp.weixin.qq.com/s/CAnhOoMffVwz4DAmOyS4uw"
+    - label: "Included in LuojiaNet"
+      url: "https://github.com/WHULuoJiaTeam/luojianet"
+
+rsp.png:
+  title: "An Empirical Study of Remote Sensing Pretraining"
+  links:
+    - label: "RSP: 遥感预训练的实证研究"
+      url: "https://mp.weixin.qq.com/s/nkpwRv_P3NyhbcsIP5Qs_Q"
+    - label: "将门创投"
+      url: "https://mp.weixin.qq.com/s/z6Nn-qatk4DnPQwzhLXHvA"
+    - label: "中国测绘学会低空开发与利用工作委员会《低空经济与时空智能协同驱动新质发展白皮书》"
+      url: "https://mp.weixin.qq.com/s/CAnhOoMffVwz4DAmOyS4uw"
+
+crossearth.png:
+  title: "CrossEarth: Geospatial Vision Foundation Model for Domain Generalizable Remote Sensing Semantic Segmentation"
+  links:
+    - label: "气象学家：全球首发！中山大学携手中科大、武大推出全球首个跨域泛化的遥感大模型！"
+      url: "https://mp.weixin.qq.com/s/nm84SQJp1RkgroZV2D3K6g"
+    - label: "CrossEarth: 首个专注遥感领域跨域泛化的视觉基础模型, 已开源模型和代码!"
+      url: "https://mp.weixin.qq.com/s/RAQK6Ma8tj1Ao64JpyUDRg"
+
+iter.png:
+  title: "ITER: Image-to-Pixel Representation for Weakly Supervised HSI Classification"
+  links:
+    - label: "高光谱图像分类：首次使用图像级标注进行像素级分类"
+      url: "https://mp.weixin.qq.com/s/aGSlGqNR4YgsEEEfCh0CEw"
+
+disep.png:
+  title: "Plug-and-play DISep: Separating dense instances for scene-to-pixel weakly-supervised change detection in high-resolution remote sensing images"
+  links:
+    - label: "即插即用模型用于弱监督遥感变化检测, 从场景级数据到实例级结果"
+      url: "https://mp.weixin.qq.com/s/mDhnHLUbhwEWxRdUIjaKCw"
+
+dsformer.png:
+  title: "Dual selective fusion transformer network for hyperspectral image classification"
+  links:
+    - label: "用于高光谱分类的双重选择融合Transformer网络, 代码开源"
+      url: "https://mp.weixin.qq.com/s/anZEu-M9D_A_rItBzPuAIQ"
+
+agrifood_survey.png:
+  title: "Empowering Agrifood System with Artificial Intelligence: A Survey of the Progress, Challenges and Opportunities"
+  links:
+    - label: "空天地一体化人工智能赋能农产品系统: 进展, 机遇与挑战综述"
+      url: "https://mp.weixin.qq.com/s/aWunI3DZhAI3AleIXVEt5g"
+
+mt-cyp-net.png:
+  title: "MT-CYP-Net: Multi-Task Network for Pixel-Level Crop Yield Prediction Under Very Few Samples"
+  links:
+    - label: "武大等单位提出多任务学习模型解决小样本场景下的像素级农作物产量预测"
+      url: "https://mp.weixin.qq.com/s/kjBTUPmLWZKp2_fi-kujvA"
+
+qxl_stcln_jag.png:
+  title: "Spatiotemporal masked pre-training for advancing crop mapping on satellite image time series with limited labels"
+  links:
+    - label: "武大团队提出时空协同网络用于自监督遥感农作物分类，代码开源"
+      url: "https://mp.weixin.qq.com/s/MReeOJ_RhD1ZykPPQUgCjg"

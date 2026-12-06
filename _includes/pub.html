@@ -1,10 +1,13 @@
 <p class="mb-4"><small>* Equal contribution &nbsp; · &nbsp; † Corresponding author</small></p>
 
+{% assign selected_images = '' | split: ',' %}
 {% for group in site.data.publications %}
 <section class="mb-5">
   <h5 class="mb-4">{{ group.direction | escape }}</h5>
 
   {% for publication in group.papers %}
+  {% assign selected_images = selected_images | push: publication.image %}
+  {% assign coverage = site.data.publication_news[publication.image] %}
   <article class="row align-items-center mb-4">
     <div class="col-md-5 col-lg-4 mb-2 mb-md-0">
       <img src="{{ publication.image | prepend: '/assets/img/pub/' | relative_url }}" class="img-fluid w-100" style="max-width: 330px;" loading="lazy" alt="">
@@ -19,8 +22,30 @@
       {% if publication.links %}
         <br>{% for link in publication.links %}[<a href="{{ link[1] | escape }}">{{ link[0] | escape }}</a>]{% unless forloop.last %} {% endunless %}{% endfor %}
       {% endif %}
+      {% if coverage %}
+        <p class="publication-news mt-2 mb-0">
+          <strong class="d-block">News &amp; impact</strong>
+          {% for link in coverage.links %}[<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>]{% unless forloop.last %} {% endunless %}{% endfor %}
+        </p>
+      {% endif %}
     </div>
   </article>
   {% endfor %}
 </section>
 {% endfor %}
+
+{% capture other_news %}
+  {% for entry in site.data.publication_news %}
+    {% unless selected_images contains entry[0] %}
+      <dt>{{ entry[1].title | escape }}</dt>
+      <dd>{% for link in entry[1].links %}[<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>]{% unless forloop.last %} {% endunless %}{% endfor %}</dd>
+    {% endunless %}
+  {% endfor %}
+{% endcapture %}
+{% assign other_news = other_news | strip %}
+{% if other_news != '' %}
+  <details id="other-publication-news">
+    <summary>News &amp; impact for other publications</summary>
+    <dl class="mt-2 mb-0">{{ other_news }}</dl>
+  </details>
+{% endif %}
