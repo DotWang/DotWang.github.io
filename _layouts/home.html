@@ -4,7 +4,7 @@ layout: default
 {% assign theme = site.data.themes[site.ui_theme] %}
 
 <!-- ABOUT ME SECTION -->
-<div class="card mx-auto border-0" style="position:relative;background-color:{{theme.home-background-color}};">
+<div class="card mx-auto border-0 profile-intro" style="position:relative;background-color:{{theme.home-background-color}};">
   <div class="row">
     <div class="col-md-4">
       {% if site.animate %}
@@ -26,8 +26,8 @@ layout: default
   </div>
 </div>
 
-<br>
-<br>
+<br class="profile-intro-gap">
+<br class="profile-intro-gap">
 
 <!-- style="font-family:{{ theme.link-font }};background-color:{{ theme.nav-color }}; -->
 
