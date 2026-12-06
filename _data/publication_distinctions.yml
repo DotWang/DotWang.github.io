@@ -1,0 +1,70 @@
+- name: ESI Hot Papers
+  papers:
+    - name: HyperSIGMA
+      venue: TPAMI
+      year: 2025
+      link: https://github.com/WHU-Sigma/HyperSIGMA#-update
+
+- name: ESI Highly Cited Papers
+  papers:
+    - name: HyperSIGMA
+      venue: TPAMI
+      year: 2025
+      link: https://github.com/WHU-Sigma/HyperSIGMA#-update
+    - name: DSFormer
+      venue: Neural Networks
+      year: 2025
+      link: https://github.com/YichuXu/DSFormer
+    - name: MTP
+      venue: JSTARS
+      year: 2024
+      link: https://github.com/ViTAE-Transformer/MTP
+    - name: DCN-T
+      venue: TIP
+      year: 2023
+      link: https://github.com/DotWang/DCN-T
+    - name: RVSA
+      venue: TGRS
+      year: 2022
+      link: https://github.com/ViTAE-Transformer/Remote-Sensing-RVSA
+    - name: RSP
+      venue: TGRS
+      year: 2022
+      link: https://github.com/ViTAE-Transformer/RSP
+    - name: FullyContNet
+      venue: TGRS
+      year: 2021
+      link: https://github.com/DotWang/FullyContNet
+    - name: ASSMN
+      venue: TGRS
+      year: 2020
+      link: https://github.com/DotWang/ASSMN
+
+- name: Highlight
+  papers:
+    - name: RDBM
+      venue: CVPR
+      year: 2026
+      link: https://cvpr.thecvf.com/virtual/2026/poster/38142
+    - name: XLRS-Bench
+      venue: CVPR
+      year: 2025
+      link: https://cvpr.thecvf.com/virtual/2025/poster/35068
+
+- name: Spotlight
+  papers:
+    - name: GeoLLaVA-8K
+      venue: NeurIPS
+      year: 2025
+      link: https://neurips.cc/virtual/2025/loc/mexico-city/poster/118553
+
+- name: Oral
+  papers:
+    - name: S5
+      venue: AAAI
+      year: 2026
+      link: https://aaai.org/wp-content/uploads/2026/01/Main-track-oral-talks.pdf#page=31
+    - name: Intra-Trajectory Consistency for Reward Modeling
+      venue: NeurIPS LP4FM Workshop
+      year: 2026
+      link: https://lp4fm.github.io/invitations/

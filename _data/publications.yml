@@ -1,10 +1,9 @@
-- direction: Geospatial Foundation Models
+- direction: Multimodal Remote Sensing Generation and Understanding
   papers:
     - title: "HyperSIGMA: Hyperspectral Intelligence Comprehension Foundation Model"
-      authors: "Di Wang*, Meiqi Hu*, Yao Jin*, Yuchun Miao*, Jiaqi Yang*, Yichu Xu*, Xiaolei Qin*, Jiaqi Ma*, Lingyu Sun*, Chenxing Li*, Chuan Fu, Hongruixuan Chen, Chengxi Han†, Naoto Yokoya, Jing Zhang†, Minqiang Xu, Lin Liu, Lefei Zhang, Chen Wu†, Bo Du†, Dacheng Tao, Liangpei Zhang†"
+      authors: Di Wang*, Meiqi Hu*, Yao Jin*, Yuchun Miao*, Jiaqi Yang*, Yichu Xu*, Xiaolei Qin*, Jiaqi Ma*, Lingyu Sun*, Chenxing Li*, Chuan Fu, Hongruixuan Chen, Chengxi Han†, Naoto Yokoya, Jing Zhang†, Minqiang Xu, Lin Liu, Lefei Zhang, Chen Wu†, Bo Du†, Dacheng Tao, Liangpei Zhang†
       venue: IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
       year: 2025
-      distinction: ESI Highly Cited Paper · ESI Hot Paper
       paper: https://ieeexplore.ieee.org/document/10949864
       image: hypersigma.png
       links:
@@ -12,7 +11,7 @@
         Project: https://whu-sigma.github.io/HyperSIGMA/
         Poster: /assets/img/pub/hypersigma_poster.png
     - title: "SARMAE: Masked Autoencoder for SAR Representation Learning"
-      authors: "Danxu Liu*, Di Wang*, Hebaixu Wang*, Haoyang Chen*, Wentao Jiang, Yilin Cheng, Haonan Guo, Wei Cui, Jing Zhang"
+      authors: Danxu Liu*, Di Wang*, Hebaixu Wang*, Haoyang Chen*, Wentao Jiang, Yilin Cheng, Haonan Guo, Wei Cui†, Jing Zhang†
       venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
       year: 2026
       paper: https://openaccess.thecvf.com/content/CVPR2026/html/Liu_SARMAE_Masked_Autoencoder_for_SAR_Representation_Learning_CVPR_2026_paper.html
@@ -20,10 +19,10 @@
       links:
         Code: https://github.com/MiliLab/SARMAE
     - title: "RoMA: Scaling up Mamba-based Foundation Models for Remote Sensing"
-      authors: "Fengxiang Wang, Yulin Wang, Mingshuo Chen, Haiyan Zhao, Yangang Sun, Shuo Wang, Hongzhen Wang, Di Wang†, Long Lan, Wenjing Yang, Jing Zhang†"
+      authors: Fengxiang Wang, Yulin Wang, Mingshuo Chen, Haiyan Zhao, Yangang Sun, Shuo Wang, Hongzhen Wang, Di Wang†, Long Lan, Wenjing Yang†, Jing Zhang†
       venue: Advances in Neural Information Processing Systems (NeurIPS)
       year: 2025
-      paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/065c00e902f3f0117d1a4da0a9b0e497-Abstract-Conference.html
+      paper: https://proceedings.neurips.cc/paper_files/paper/2025/file/065c00e902f3f0117d1a4da0a9b0e497-Paper-Conference.pdf
       image: roma_neurips.png
       links:
         Code: https://github.com/MiliLab/RoMA
@@ -31,73 +30,104 @@
       authors: Di Wang, Jing Zhang, Minqiang Xu, Lin Liu, Dongsheng Wang, Erzhong Gao, Chengxi Han, Haonan Guo, Bo Du, Dacheng Tao, Liangpei Zhang
       venue: IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS)
       year: 2024
-      distinction: ESI Highly Cited Paper
       paper: https://ieeexplore.ieee.org/document/10547536
       image: mtp.png
       links:
         Code: https://github.com/ViTAE-Transformer/MTP
     - title: Advancing Plain Vision Transformer Toward Remote Sensing Foundation Model
-      authors: "Di Wang*, Qiming Zhang*, Yufei Xu*, Jing Zhang, Bo Du, Dacheng Tao, Liangpei Zhang"
+      authors: Di Wang*, Qiming Zhang*, Yufei Xu*, Jing Zhang, Bo Du, Dacheng Tao, Liangpei Zhang
       venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
       year: 2022
-      distinction: ESI Highly Cited Paper
       paper: https://ieeexplore.ieee.org/document/9956816
       image: rvsa.png
       links:
         Code: https://github.com/ViTAE-Transformer/Remote-Sensing-RVSA
     - title: An Empirical Study of Remote Sensing Pretraining
-      authors: "Di Wang*, Jing Zhang*, Bo Du, Gui-Song Xia, Dacheng Tao"
+      authors: Di Wang*, Jing Zhang*, Bo Du, Gui-Song Xia, Dacheng Tao
       venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
       year: 2022
-      distinction: ESI Highly Cited Paper
       paper: https://ieeexplore.ieee.org/document/9782149
       image: rsp.png
       links:
         Code: https://github.com/ViTAE-Transformer/RSP
         Talk: https://www.bilibili.com/video/BV1y5411979L/?spm_id_from=333.999.0.0
         Slide: https://mp.weixin.qq.com/s/-2PHJ4Iwi2sR2Iv5eaPZ2w
-
-- direction: Multimodal Geospatial Understanding
-  papers:
-    - title: "SPEX: A Vision–Language Model for Land Cover Extraction on Spectral Remote Sensing Images"
-      authors: "Dongchen Si*, Di Wang*, Erzhong Gao, Xiaolei Qin, Liu Zhao, Jing Zhang, Minqiang Xu†, Jianbo Zhan†, Jianshe Wang, Lin Liu, Bo Du, Liangpei Zhang"
+    - title: "MBTI: A Multibranch Efficient Fine-Tuning Framework for Hyperspectral Image Classification With Foundation Models"
+      authors: Mingzhen Xu, Haonan Guo, Di Wang†, Yinghua Qu, Zhiliang Zhou, Lei Zhang, Huiwen Yao, Rui Zhao, Fengxiang Wang†, Gang Wan†, Bo Du†, Liangpei Zhang
       venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
       year: 2026
-      paper: https://doi.org/10.1109/TGRS.2026.3670308
-      image: spex.png
+      paper: https://doi.org/10.1109/TGRS.2026.3745409
+      image: mbti.png
       links:
-        Code: https://github.com/MiliLab/SPEX
+        Code: https://github.com/Azhenmiddleblock/MBTI
+    - title: "PHDMamba: Progressive Hybrid Mamba for Hyperspectral Image Classification"
+      authors: Yichu Xu, Chengxi Han, Shi Chen, Yao Jin, Yuchun Miao, Haonan Guo, Di Wang†
+      venue: IEEE Geoscience and Remote Sensing Letters (GRSL)
+      year: 2025
+      paper: https://ieeexplore.ieee.org/document/11222630
+      image: phdmamba.png
+      links:
+        Code: https://github.com/YichuXu/PHDMamba
+    - title: "DCN-T: Dual Context Network with Transformer for Hyperspectral Image Classification"
+      authors: Di Wang, Jing Zhang, Bo Du, Liangpei Zhang, Dacheng Tao
+      venue: IEEE Transactions on Image Processing (TIP)
+      year: 2023
+      paper: https://ieeexplore.ieee.org/document/10112639
+      image: dcnt.png
+      links:
+        Code: https://github.com/DotWang/DCN-T
+    - title: "HKNAS: Classification of Hyperspectral Imagery Based on Hyper Kernel Neural Architecture Search"
+      authors: Di Wang, Bo Du, Liangpei Zhang, Dacheng Tao
+      venue: IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
+      year: 2023
+      paper: https://ieeexplore.ieee.org/document/10159237
+      image: hknas.png
+      links:
+        Code: https://github.com/DotWang/HKNAS
+    - title: Spectral-Spatial Global Graph Reasoning for Hyperspectral Image Classification
+      authors: Di Wang, Bo Du, Liangpei Zhang
+      venue: IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
+      year: 2023
+      paper: https://ieeexplore.ieee.org/document/10114988
+      image: ssgrn.png
+      links:
+        Code: https://github.com/DotWang/SSGRN
+    - title: Fully Contextual Network for Hyperspectral Scene Parsing
+      authors: Di Wang, Bo Du, Liangpei Zhang
+      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
+      year: 2021
+      paper: https://ieeexplore.ieee.org/document/9347487
+      image: fcont.png
+      links:
+        Code: https://github.com/DotWang/FullyContNet
+    - title: Adaptive Spectral–Spatial Multiscale Contextual Feature Extraction for Hyperspectral Image Classification
+      authors: Di Wang, Bo Du, Liangpei Zhang, Yonghao Xu
+      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
+      year: 2020
+      paper: https://ieeexplore.ieee.org/document/9121743
+      image: assmn.png
+      links:
+        Code: https://github.com/DotWang/ASSMN
+- direction: Geospatial Cognition and Reasoning
+  papers:
     - title: "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization"
-      authors: "Zixuan Song, Jing Zhang†, Di Wang†, Zidie Zhou, Wenbin Liu, Haonan Guo†, En Wang†, Bo Du†"
+      authors: Zixuan Song, Jing Zhang†, Di Wang†, Zidie Zhou, Wenbin Liu, Haonan Guo†, En Wang†, Bo Du†
       venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
       year: 2026
       paper: https://openaccess.thecvf.com/content/CVPR2026/html/Song_GeoBridge_A_Semantic-Anchored_Multi-View_Foundation_Model_Bridging_Images_and_Text_CVPR_2026_paper.html
       image: geobridge.png
       links:
         Code: https://github.com/MiliLab/GeoBridge
-    - title: "GeoLLaVA-8K: Scaling Remote-Sensing Multimodal Large Language Models to 8K Resolution"
-      authors: Fengxiang Wang, Mingshuo Chen, Yueying Li, Di Wang, Haotian Wang, Zonghao Guo, Zefan Wang, Boqi Shan, Long Lan, Yulin Wang, Hongzhen Wang, Wenjing Yang, Bo Du, Jing Zhang
-      venue: Advances in Neural Information Processing Systems (NeurIPS)
-      year: 2025
-      distinction: NeurIPS Spotlight
-      paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e95ef5c6ed4096c609e0b8b47ffaeb9b-Abstract-Conference.html
-      image: geollava8k_neurips.png
+    - title: "SPEX: A Vision–Language Model for Land Cover Extraction on Spectral Remote Sensing Images"
+      authors: Dongchen Si*, Di Wang*, Erzhong Gao, Xiaolei Qin, Liu Zhao, Jing Zhang, Minqiang Xu†, Jianbo Zhan†, Jianshe Wang, Lin Liu, Bo Du, Liangpei Zhang
+      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
+      year: 2026
+      paper: https://doi.org/10.1109/TGRS.2026.3670308
+      image: spex.png
       links:
-        Code: https://github.com/MiliLab/GeoLLaVA-8K
-    - title: "XLRS-Bench: Could Your Multimodal LLMs Understand Extremely Large Ultra-High-Resolution Remote Sensing Imagery?"
-      authors: Fengxiang Wang, Hongzhen Wang, Zonghao Guo, Di Wang, Yulin Wang, Mingshuo Chen, Qiang Ma, Long Lan, Wenjing Yang, Jing Zhang, Zhiyuan Liu, Maosong Sun
-      venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
-      year: 2025
-      distinction: CVPR Highlight
-      paper: https://cvpr.thecvf.com/virtual/2025/poster/35068
-      image: xlrsbench.png
-      links:
-        Project: https://xlrs-bench.github.io/
-
-- direction: Scalable and Generalizable Remote Sensing Segmentation
-  papers:
+        Code: https://github.com/MiliLab/SPEX
     - title: "CrossEarth: Geospatial Vision Foundation Model for Domain Generalizable Remote Sensing Semantic Segmentation"
-      authors: "Ziyang Gong*, Zhixiang Wei*, Di Wang*, Xiaoxing Hu*, Xianzheng Ma, Hongruixuan Chen, Yuru Jia, Yupeng Deng, Zhenming Ji, Xiangwei Zhu, Xue Yang, Naoto Yokoya, Jing Zhang, Bo Du, Junchi Yan, Liangpei Zhang"
+      authors: Ziyang Gong*, Zhixiang Wei*, Di Wang*, Xiaoxing Hu*, Xianzheng Ma, Hongruixuan Chen, Yuru Jia, Yupeng Deng, Zhenming Ji, Xiangwei Zhu, Xue Yang, Naoto Yokoya, Jing Zhang, Bo Du, Junchi Yan, Liangpei Zhang
       venue: IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
       year: 2026
       paper: https://ieeexplore.ieee.org/document/11316817
@@ -105,15 +135,6 @@
       links:
         Code: https://github.com/VisionXLab/CrossEarth
         Project: https://cuzyoung.github.io/CrossEarth-Homepage/
-    - title: "S5: Scalable Semi-Supervised Semantic Segmentation in Remote Sensing"
-      authors: Liang Lv, Di Wang, Jing Zhang, Lefei Zhang
-      venue: AAAI Conference on Artificial Intelligence (AAAI)
-      year: 2026
-      distinction: AAAI Oral
-      paper: https://doi.org/10.1609/aaai.v40i10.37715
-      image: s5_aaai.png
-      links:
-        Code: https://github.com/MiliLab/S5
     - title: "SAMRS: Scaling-up Remote Sensing Segmentation Dataset with Segment Anything Model"
       authors: Di Wang, Jing Zhang, Bo Du, Minqiang Xu, Lin Liu, Dacheng Tao, Liangpei Zhang
       venue: Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (NeurIPS)
@@ -123,50 +144,44 @@
       links:
         Code: https://github.com/ViTAE-Transformer/SAMRS
         Poster: /assets/img/pub/samrs_poster.png
-
-- direction: Hyperspectral Image Analysis and Image Restoration
+- direction: Spatiotemporal Remote Sensing and Applications
   papers:
-    - title: "MBTI: A Multibranch Efficient Fine-Tuning Framework for Hyperspectral Image Classification With Foundation Models"
-      authors: "Mingzhen Xu, Haonan Guo, Di Wang†, Yinghua Qu, Zhiliang Zhou, Lei Zhang, Huiwen Yao, Rui Zhao, Fengxiang Wang†, Gang Wan†, Bo Du†, Liangpei Zhang"
-      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
+    - title: "RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?"
+      authors: Hongjie Zhou, Shiqin Wang†, Haoyang Chen, Haonan Guo, Di Wang†, Juhua Liu, Fu Lin, Yong Luo†
+      venue: AAAI Conference on Artificial Intelligence (AAAI)
+      year: 2027
+      status: accepted
+      image: rsvideo.png
+      links:
+        Project: https://hongjiezhou0329.github.io/RSVideo/
+    - title: "DIAL: Dynamic and Informed Adjustment of the Native Stochastic Law for Reliable Weather Ensembles"
+      authors: Yucheng Wang, Haonan Guo†, Tianhao Zhao, Di Wang†, Yu Wu†, Zengmao Wang, Bo Du†
+      venue: AAAI Conference on Artificial Intelligence (AAAI)
+      year: 2027
+      status: accepted
+      image: dial.png
+      links:
+        Code: https://github.com/CNWHUWyc/DIAL
+    - title: "TiMo: Spatiotemporal Foundation Model for Satellite Image Time Series"
+      authors: Xiaolei Qin*, Di Wang*, Jing Zhang†, Fengxiang Wang, Xin Su, Bo Du†, Liangpei Zhang
+      venue: Science China Information Sciences (SCIS)
       year: 2026
-      paper: https://doi.org/10.1109/TGRS.2026.3745409
-      image: mbti.png
+      status: accepted
+      image: timo.png
       links:
-        Code: https://github.com/Azhenmiddleblock/MBTI
-    - title: Residual Diffusion Bridge Model for Image Restoration
-      authors: "Hebaixu Wang, Jing Zhang†, Haoyang Chen, Haonan Guo, Di Wang, Jiayi Ma†, Bo Du†"
-      venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
-      year: 2026
-      distinction: CVPR Highlight
-      paper: https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Residual_Diffusion_Bridge_Model_for_Image_Restoration_CVPR_2026_paper.html
-      image: rdbm.png
+        Code: https://github.com/MiliLab/TiMo
+        Supplement: https://files.sciengine.com/base/2113101594936610816/edit_supplementary.pdf
+    - title: "MT-CYP-Net: Multi-Task Network for Pixel-Level Crop Yield Prediction Under Very Few Samples"
+      authors: Shenzhou Liu*, Di Wang*, Haonan Guo, Chengxi Han, Wenzhi Zeng†
+      venue: International Journal of Applied Earth Observation and Geoinformation (JAG)
+      year: 2025
+      paper: https://doi.org/10.1016/j.jag.2025.104748
+      image: mt-cyp-net.png
+    - title: "Empowering Agrifood System with Artificial Intelligence: A Survey of the Progress, Challenges and Opportunities"
+      authors: Tao Chen*, Liang Lv*, Di Wang*, Jing Zhang, Yue Yang, Zeyang Zhao, Chen Wang, Xiaowei Guo, Hao Chen, Qingye Wang, Yufei Xu, Qiming Zhang, Bo Du, Liangpei Zhang, Dacheng Tao
+      venue: ACM Computing Surveys (CSUR)
+      year: 2024
+      paper: https://doi.org/10.1145/3698589
+      image: agrifood_survey.png
       links:
-        Code: https://github.com/MiliLab/RDBM
-    - title: "DCN-T: Dual Context Network with Transformer for Hyperspectral Image Classification"
-      authors: Di Wang, Jing Zhang, Bo Du, Liangpei Zhang, Dacheng Tao
-      venue: IEEE Transactions on Image Processing (TIP)
-      year: 2023
-      distinction: ESI Highly Cited Paper
-      paper: https://ieeexplore.ieee.org/document/10112639
-      image: dcnt.png
-      links:
-        Code: https://github.com/DotWang/DCN-T
-    - title: Fully Contextual Network for Hyperspectral Scene Parsing
-      authors: Di Wang, Bo Du, Liangpei Zhang
-      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
-      year: 2021
-      distinction: ESI Highly Cited Paper
-      paper: https://ieeexplore.ieee.org/document/9347487
-      image: fcont.png
-      links:
-        Code: https://github.com/DotWang/FullyContNet
-    - title: Adaptive Spectral–Spatial Multiscale Contextual Feature Extraction for Hyperspectral Image Classification
-      authors: Di Wang, Bo Du, Liangpei Zhang, Yonghao Xu
-      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
-      year: 2020
-      distinction: ESI Highly Cited Paper
-      paper: https://ieeexplore.ieee.org/document/9121743
-      image: assmn.png
-      links:
-        Code: https://github.com/DotWang/ASSMN
+        Project: https://github.com/Frenkie14/Agrifood-Survey

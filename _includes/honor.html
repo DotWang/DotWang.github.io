@@ -4,15 +4,47 @@
 
 <ul>
 <li>2026: First Prize, Hubei Provincial Science and Technology Progress Award | 湖北省科学技术进步奖一等奖</li>
+<li>2026: Best Poster Award, China Spatial Intelligence Conference (ChinaSI) | 中国空间智能大会最佳海报奖 · <a href="https://proceedings.mlr.press/v306/chen26go.html">Any2Any (ICML 2026)</a> · <a href="https://zgc-webcompetition.gitee.io/ai4rs/news.html?article=icml-2026">Project announcement</a></li>
+<li>2026: Runner-Up Award, NeurIPS Workshop on Linguistic Principles for Foundation Models (LP4FM) · <a href="https://lp4fm.github.io/invitations/">Intra-Trajectory Consistency for Reward Modeling</a></li>
 <li>2026: Outstanding Presentation Award at the 2026 Young Scientists Symposium on Remote Sensing | 2026遥感青年科学家研讨会优秀报告奖</li>
-<li>2025: China Remote Sensing Outstanding Achievement First-Class Prize | 2025年中国遥感优秀成果一等奖</li>
-<li>2025: People's Choice Poster Award of Vision And Learning Seminar 2025 | VALSE 2025 人气海报奖</li>
-<li>2024: Fundamental Research Project for Young Professional from NSFC | 国家自然科学基金青年学生基础研究项目（博士研究生）</li>
+<li>2025: China Remote Sensing Outstanding Achievement First-Class Prize | 2025年中国遥感优秀成果一等奖 · <a href="https://sigma.whu.edu.cn/info/1051/4361.htm">HyperSIGMA (TPAMI 2025)</a></li>
+<li>2025: People's Choice Poster Award, Vision And Learning Seminar | VALSE 2025 人气海报奖 · <a href="https://valser.org/article-888-1.html">HyperSIGMA (TPAMI 2025)</a></li>
 <li>2024: Second-Prize of the PhD Student Forum of the School of Computer Science in Wuhan University | 武汉大学计算机学院博士生论坛二等奖</li>
 <li>2023: Graduate Academic Innovation First-Class Prize in Wuhan University | 武汉大学研究生学术创新一等奖 </li>
 <li>2022-2023: First and Second-Class Academic Scholarship for Graduate Student in Wuhan University | 武汉大学研究生学业一、二等奖 </li>
 <li>2015-2017: Second and Third-Class Academic Scholarship in China University of Petroleum (East China) | 中石大华东学业二、三等奖 </li>
 </ul>
+
+<br>
+
+<h4>Research Funding and Fellowships</h4>
+
+<br>
+
+<ul>
+<li>Postdoctoral Fellowship Program of CPSF | 国家资助博士后研究人员计划</li>
+<li>Hubei Postdoctoral Top Talent Recruitment Program | 湖北省博士后尖端人才引进项目</li>
+<li>2026: Wuhan University Hongyi Postdoctoral Fellowship | 武汉大学“弘毅博士后”计划</li>
+<li>2024: NSFC Basic Research Program for Young Students (Doctoral Students) | 国家自然科学基金青年学生基础研究项目（博士研究生）</li>
+</ul>
+
+<br>
+
+<h4>Publication Distinctions</h4>
+
+<br>
+
+{% for distinction in site.data.publication_distinctions %}
+<h5>{{ distinction.name | escape }}</h5>
+<ul class="mb-4">
+  {% for paper in distinction.papers %}
+  <li>
+    {% if paper.link %}<a href="{{ paper.link | escape }}">{{ paper.name | escape }}</a>{% else %}{{ paper.name | escape }}{% endif %}
+    · {{ paper.venue | escape }} {{ paper.year }}
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
 
 <br>
  

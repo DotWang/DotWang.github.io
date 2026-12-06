@@ -1,5 +1,29 @@
 # Publication-level coverage, keyed by the figure filename in publications.yml.
 
+dial.png:
+  title: "DIAL: Dynamic and Informed Adjustment of the Native Stochastic Law for Reliable Weather Ensembles"
+  links:
+    - label: "团队十篇空天视觉智能代表成果"
+      url: "https://mp.weixin.qq.com/s/Vac3GYCWIsdX4BA5mYmaTA"
+
+rsvideo.png:
+  title: "RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?"
+  links:
+    - label: "团队十篇空天视觉智能代表成果"
+      url: "https://mp.weixin.qq.com/s/Vac3GYCWIsdX4BA5mYmaTA"
+
+sarmae.png:
+  title: "SARMAE: Masked Autoencoder for SAR Representation Learning"
+  links:
+    - label: "团队十篇空天视觉智能代表成果"
+      url: "https://mp.weixin.qq.com/s/Vac3GYCWIsdX4BA5mYmaTA"
+
+geobridge.png:
+  title: "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization"
+  links:
+    - label: "团队十篇空天视觉智能代表成果"
+      url: "https://mp.weixin.qq.com/s/Vac3GYCWIsdX4BA5mYmaTA"
+
 samrs.png:
   title: "SAMRS: Scaling-up Remote Sensing Segmentation Dataset with Segment Anything Model"
   links:
