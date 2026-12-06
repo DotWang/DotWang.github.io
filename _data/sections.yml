@@ -4,7 +4,7 @@
   url: pub.html
   first: true
 
-- name: Publications
+- name: Selected Pub
   id: publications
   description: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
   url: pub.html
@@ -20,12 +20,6 @@
   id: honors
   description: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
   content: pub.html
-  first: false
-
-- name: Co-Authors
-  id: co-authors
-  description: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  content: 
   first: false
 
 # - name: Teaching

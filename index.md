@@ -7,7 +7,7 @@ date: 2020-11-20
 
 <br>
 
-#### PhD Candidate
+#### Postdoctoral Researcher
 
 
 #### School of Computer Science, Wuhan University

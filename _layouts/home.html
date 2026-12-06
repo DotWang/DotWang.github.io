@@ -8,9 +8,9 @@ layout: default
   <div class="row">
     <div class="col-md-4">
       {% if site.animate %}
-        <img src="{{ site.profile_image }}" class="img-thumbnail float-left animate__animated animate__fadeInLeft shadow bg-white rounded" alt="...">
+        <img src="{{ site.profile_image }}" class="img-thumbnail profile-portrait d-block mx-auto ml-md-0 animate__animated animate__fadeInLeft shadow bg-white rounded" alt="Di Wang">
       {% else %}
-        <img src="{{ site.profile_image }}" class="img-thumbnail float-left" alt="...">
+        <img src="{{ site.profile_image }}" class="img-thumbnail profile-portrait d-block mx-auto ml-md-0" alt="Di Wang">
       {% endif %}
     </div>
     <!-- EDUCATION SECTION -->
@@ -40,15 +40,9 @@ layout: default
   <div class="card-header" style="background-color:{{ theme.home-highlight-background }};">
     <ul class="nav nav-tabs card-header-tabs" id="test-list" role="tablist">
       {% for section in site.data.sections %}
-        {% if section.first %}
-          <li class="nav-item">
-            <a class="nav-link shadow-none" id="{{ section.jsid }}" href="#{{section.id}}" role="tab" aria-controls="{{section.id}}" aria-selected="true" style="font-family:{{ theme.font}};color:{{ theme.home-highlight-header-text}};background-color:{{theme.home-highlight-background}}">{{section.emoji}} {{section.name}}</a>
-          </li>
-        {% else %}
-          <li class="nav-item">
-              <a class="nav-link" id="{{ section.jsid }}" href="#{{section.id}}" role="tab" aria-controls="{{section.id}}" aria-selected="true" style="font-family:{{ theme.font}};color:{{ theme.home-highlight-header-text}};background-color:{{theme.home-highlight-background}}">{{section.emoji}} {{section.name}}</a>
-          </li>
-        {% endif %}
+        <li class="nav-item">
+          <a class="nav-link{% if section.first %} active shadow-none{% endif %}" id="{{ section.id }}-tab" href="#{{ section.id }}" role="tab" aria-controls="{{ section.id }}" aria-selected="{{ section.first }}" style="font-family:{{ theme.font }};color:{{ theme.home-highlight-header-text }};background-color:{{ theme.home-highlight-background }}">{{ section.name }}</a>
+        </li>
       {% endfor %}
     </ul>
   </div>
@@ -57,8 +51,8 @@ layout: default
         {% for section in site.data.sections %}
           {% if section.first %}
             {% if section.name == "Experiences" %}
-              <div class="tab-pane active overflow-auto" id="{{section.id}}" role="tabpanel">
-                <p>{% include exp.html %}</p>
+              <div class="tab-pane active overflow-auto" id="{{section.id}}" role="tabpanel" aria-labelledby="{{ section.id }}-tab">
+                {% include exp.html %}
               </div>
             {% else %}
               <div class="tab-pane overflow-auto" id="{{section.id}}" role="tabpanel">
@@ -66,21 +60,17 @@ layout: default
               </div>
             {% endif %}
           {% else %}
-            {% if section.name == "Publications" %}
-              <div class="tab-pane overflow-auto" id="{{section.id}}" role="tabpanel">
-                <p class="card-text">{% include pub.html %}</p>
+            {% if section.id == "publications" %}
+              <div class="tab-pane overflow-auto" id="{{section.id}}" role="tabpanel" aria-labelledby="{{ section.id }}-tab">
+                {% include pub.html %}
               </div>
             {% elsif section.name == "Services" %}
-              <div class="tab-pane overflow-auto" id="{{section.id}}" role="tabpanel">
-                <p class="card-text">{% include serve.html %}</p>
+              <div class="tab-pane overflow-auto" id="{{section.id}}" role="tabpanel" aria-labelledby="{{ section.id }}-tab">
+                {% include serve.html %}
               </div>
             {% elsif section.name == "Honors" %}
-              <div class="tab-pane overflow-auto" id="{{section.id}}" role="tabpanel">
-                <p class="card-text">{% include honor.html %}</p>
-              </div>
-            {% elsif section.name == "Co-Authors" %}
-              <div class="tab-pane overflow-auto" id="{{section.id}}" role="tabpanel">
-                <p class="card-text">{% include friendlink.html %}</p>
+              <div class="tab-pane overflow-auto" id="{{section.id}}" role="tabpanel" aria-labelledby="{{ section.id }}-tab">
+                {% include honor.html %}
               </div>
             {% else %}
               <div class="tab-pane overflow-auto" id="{{section.id}}" role="tabpanel" aria-labelledby="{{section.id}}-tab">  
@@ -97,7 +87,7 @@ layout: default
 <br>
 
 <div align='center'>
-  <a href="http://s01.flagcounter.com/more/bD"><img src="https://s01.flagcounter.com/map/bD/size_s/txt_000000/border_CCCCCC/pageviews_1/viewers_0/flags_0/" alt="Flag Counter" border="0"></a>
+  <a href="http://s01.flagcounter.com/more/bD"><img src="https://s01.flagcounter.com/map/bD/size_s/txt_000000/border_CCCCCC/pageviews_1/viewers_0/flags_0/" class="img-fluid" alt="Flag Counter" border="0"></a>
 </div>
 
 <!-- ANIMATE.JS ANIMATE LIBRARY
