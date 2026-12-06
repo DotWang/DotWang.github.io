@@ -17,7 +17,7 @@
       links:
         Code: https://github.com/MiliLab/DAMP
 
-- direction: Multimodal Remote Sensing Understanding and Interpretation
+- direction: Remote Sensing Foundation Models and Representation Learning
   papers:
     - title: "HyperSIGMA: Hyperspectral Intelligence Comprehension Foundation Model"
       authors: Di Wang*, Meiqi Hu*, Yao Jin*, Yuchun Miao*, Jiaqi Yang*, Yichu Xu*, Xiaolei Qin*, Jiaqi Ma*, Lingyu Sun*, Chenxing Li*, Chuan Fu, Hongruixuan Chen, Chengxi Han†, Naoto Yokoya, Jing Zhang†, Minqiang Xu, Lin Liu, Lefei Zhang, Chen Wu†, Bo Du†, Dacheng Tao, Liangpei Zhang†
@@ -37,31 +37,6 @@
       image: sarmae.png
       links:
         Code: https://github.com/MiliLab/SARMAE
-    - title: "SPEX: A Vision–Language Model for Land Cover Extraction on Spectral Remote Sensing Images"
-      authors: Dongchen Si*, Di Wang*, Erzhong Gao, Xiaolei Qin, Liu Zhao, Jing Zhang, Minqiang Xu†, Jianbo Zhan†, Jianshe Wang, Lin Liu, Bo Du, Liangpei Zhang
-      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
-      year: 2026
-      paper: https://doi.org/10.1109/TGRS.2026.3670308
-      image: spex.png
-      links:
-        Code: https://github.com/MiliLab/SPEX
-    - title: "UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes"
-      authors: Shuo Ni, Di Wang, He Chen, Haonan Guo†, Ning Zhang†, Jing Zhang†
-      venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
-      year: 2026
-      paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ni_UniGeoSeg_Towards_Unified_Open-World_Segmentation_for_Geospatial_Scenes_CVPR_2026_paper.html
-      image: unigeoseg.png
-      links:
-        Code: https://github.com/MiliLab/UniGeoSeg
-    - title: "CrossEarth: Geospatial Vision Foundation Model for Domain Generalizable Remote Sensing Semantic Segmentation"
-      authors: Ziyang Gong*, Zhixiang Wei*, Di Wang*, Xiaoxing Hu*, Xianzheng Ma, Hongruixuan Chen, Yuru Jia, Yupeng Deng, Zhenming Ji, Xiangwei Zhu, Xue Yang, Naoto Yokoya, Jing Zhang, Bo Du, Junchi Yan, Liangpei Zhang
-      venue: IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
-      year: 2026
-      paper: https://ieeexplore.ieee.org/document/11316817
-      image: crossearth.png
-      links:
-        Code: https://github.com/VisionXLab/CrossEarth
-        Project: https://cuzyoung.github.io/CrossEarth-Homepage/
     - title: "MTP: Advancing Remote Sensing Foundation Model via Multi-Task Pretraining"
       authors: Di Wang, Jing Zhang, Minqiang Xu, Lin Liu, Dongsheng Wang, Erzhong Gao, Chengxi Han, Haonan Guo, Bo Du, Dacheng Tao, Liangpei Zhang
       venue: IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS)
@@ -70,15 +45,6 @@
       image: mtp.png
       links:
         Code: https://github.com/ViTAE-Transformer/MTP
-    - title: "SAMRS: Scaling-up Remote Sensing Segmentation Dataset with Segment Anything Model"
-      authors: Di Wang, Jing Zhang, Bo Du, Minqiang Xu, Lin Liu, Dacheng Tao, Liangpei Zhang
-      venue: Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (NeurIPS)
-      year: 2023
-      paper: https://papers.nips.cc/paper_files/paper/2023/hash/1be3843e534ee06d3a70c7f62b983b31-Abstract-Datasets_and_Benchmarks.html
-      image: samrs.png
-      links:
-        Code: https://github.com/ViTAE-Transformer/SAMRS
-        Poster: /assets/img/pub/samrs_poster.png
     - title: Advancing Plain Vision Transformer Toward Remote Sensing Foundation Model
       authors: Di Wang*, Qiming Zhang*, Yufei Xu*, Jing Zhang, Bo Du, Dacheng Tao, Liangpei Zhang
       venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
@@ -97,6 +63,43 @@
         Code: https://github.com/ViTAE-Transformer/RSP
         Talk: https://www.bilibili.com/video/BV1y5411979L/?spm_id_from=333.999.0.0
         Slide: https://mp.weixin.qq.com/s/-2PHJ4Iwi2sR2Iv5eaPZ2w
+
+- direction: Geospatial Cognition and Reasoning
+  papers:
+    - title: "SPEX: A Vision–Language Model for Land Cover Extraction on Spectral Remote Sensing Images"
+      authors: Dongchen Si*, Di Wang*, Erzhong Gao, Xiaolei Qin, Liu Zhao, Jing Zhang, Minqiang Xu†, Jianbo Zhan†, Jianshe Wang, Lin Liu, Bo Du, Liangpei Zhang
+      venue: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
+      year: 2026
+      paper: https://doi.org/10.1109/TGRS.2026.3670308
+      image: spex.png
+      links:
+        Code: https://github.com/MiliLab/SPEX
+    - title: "CrossEarth: Geospatial Vision Foundation Model for Domain Generalizable Remote Sensing Semantic Segmentation"
+      authors: Ziyang Gong*, Zhixiang Wei*, Di Wang*, Xiaoxing Hu*, Xianzheng Ma, Hongruixuan Chen, Yuru Jia, Yupeng Deng, Zhenming Ji, Xiangwei Zhu, Xue Yang, Naoto Yokoya, Jing Zhang, Bo Du, Junchi Yan, Liangpei Zhang
+      venue: IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
+      year: 2026
+      paper: https://ieeexplore.ieee.org/document/11316817
+      image: crossearth.png
+      links:
+        Code: https://github.com/VisionXLab/CrossEarth
+        Project: https://cuzyoung.github.io/CrossEarth-Homepage/
+    - title: "UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes"
+      authors: Shuo Ni, Di Wang, He Chen, Haonan Guo†, Ning Zhang†, Jing Zhang†
+      venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+      year: 2026
+      paper: https://openaccess.thecvf.com/content/CVPR2026/html/Ni_UniGeoSeg_Towards_Unified_Open-World_Segmentation_for_Geospatial_Scenes_CVPR_2026_paper.html
+      image: unigeoseg.png
+      links:
+        Code: https://github.com/MiliLab/UniGeoSeg
+    - title: "SAMRS: Scaling-up Remote Sensing Segmentation Dataset with Segment Anything Model"
+      authors: Di Wang, Jing Zhang, Bo Du, Minqiang Xu, Lin Liu, Dacheng Tao, Liangpei Zhang
+      venue: Advances in Neural Information Processing Systems, Datasets and Benchmarks Track (NeurIPS)
+      year: 2023
+      paper: https://papers.nips.cc/paper_files/paper/2023/hash/1be3843e534ee06d3a70c7f62b983b31-Abstract-Datasets_and_Benchmarks.html
+      image: samrs.png
+      links:
+        Code: https://github.com/ViTAE-Transformer/SAMRS
+        Poster: /assets/img/pub/samrs_poster.png
 
 - direction: Spatiotemporal Remote Sensing and Applications
   papers:
