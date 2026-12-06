@@ -24,7 +24,7 @@
         <br>{% for link in publication.links %}[<a href="{{ link[1] | escape }}">{{ link[0] | escape }}</a>]{% unless forloop.last %} {% endunless %}{% endfor %}
       {% endif %}
       {% if coverage %}
-        <span class="publication-news ml-1">
+        <br><span class="publication-news">
           <strong>News：</strong>
           {% for link in coverage.links %}[<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>]{% unless forloop.last %} {% endunless %}{% endfor %}
         </span>
